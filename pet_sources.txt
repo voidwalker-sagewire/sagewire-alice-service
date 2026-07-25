@@ -1,0 +1,33 @@
+# ALICE KNOWLEDGE BASE — Dog & Cat Veterinary Sources
+# Primary: UC Davis School of Veterinary Medicine — Animal Health Topics
+# (public, vet-school authored, written for pet owners, attributable — the
+# companion-animal equivalent of UNL BeefWatch for Dave).
+# Plus Cornell Riney Canine Health Center for first-aid/poison content.
+# Each URL is fetched, chunked, embedded, and stored WITH its source so Alice cites it.
+# Verified reachable 2026.
+
+# ─────────────────────────────────────────────
+# TOXINS / POISONS (Alice's most critical safety area)
+# ─────────────────────────────────────────────
+https://healthtopics.vetmed.ucdavis.edu/health-topics/chocolate-poisoning-dogs
+https://healthtopics.vetmed.ucdavis.edu/tags/poisoning
+https://healthtopics.vetmed.ucdavis.edu/tags/toxic
+https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/first-aid-poisonous-substances
+https://vet.uga.edu/pet-toxicity-prevention/2-9
+
+# ─────────────────────────────────────────────
+# VACCINATION / PREVENTIVE CARE
+# ─────────────────────────────────────────────
+https://healthtopics.vetmed.ucdavis.edu/health-topics/feline/vaccination-guidelines-dogs-and-cats
+
+# ─────────────────────────────────────────────
+# COMMON CONDITIONS — DOGS & CATS
+# ─────────────────────────────────────────────
+https://healthtopics.vetmed.ucdavis.edu/health-topics/canine/allergies-pets
+https://healthtopics.vetmed.ucdavis.edu/tags/cats
+https://healthtopics.vetmed.ucdavis.edu/tags/behavior
+
+# ─────────────────────────────────────────────
+# HUBS (broad topic indexes — many linked conditions)
+# ─────────────────────────────────────────────
+https://healthtopics.vetmed.ucdavis.edu/
