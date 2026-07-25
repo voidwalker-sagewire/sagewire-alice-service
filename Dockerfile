@@ -28,6 +28,7 @@ RUN python -c "from sentence_transformers import SentenceTransformer; SentenceTr
 
 COPY alice_vet_api.py .
 COPY alice_vet_ingest.py .
+COPY pet_sources.txt .
 
 # Alice reads her knowledge base from the persistent volume.
 ENV CHROMA_DB_PATH=/data/alice_pet_db
